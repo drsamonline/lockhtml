@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="lockhtml — PIN-protect or one-time-view any HTML file with AES-256-GCM — a cross-platform CLI plus a browser GUI that runs on any OS." width="100%">
+  <img src="assets/readme/card.svg" alt="lockhtml: PIN-protect or one-time-view any HTML file with AES-256-GCM - a cross-platform CLI plus a browser GUI that runs on any OS." width="100%">
 </p>
 <!-- visual:end -->
 

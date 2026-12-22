@@ -1,0 +1,82 @@
+{
+  "$comment": "Every binary asset needs an entry. See drsamonline/gate-kit's assets gate.",
+  "assets": [
+    {
+      "path": "assets/gate.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "assets/gui-lock.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "assets/readme/card.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn by forge tools/readme-visuals.py"
+    },
+    {
+      "path": "docs/assets/gate.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/assets/gui-lock.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/assets/lockhtml-icon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/icon.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/icon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/play/icon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/shot.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "lockhtml/gui/icon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "$comment": "The runner the gate should use. `pyproject.toml` sets `addopts = \"-q\"`, so every pytest invocation is already quiet; passing `-q` again suppresses the summary line entirely and the suite prints no count at all. This names the invocation that does print one.",
+  "runner": "python3 -m pytest -p no:cacheprovider -o addopts='' tests -q"
+}

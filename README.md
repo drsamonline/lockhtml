@@ -359,3 +359,11 @@ make build           # regenerate + minify the GUI and viewers
 | My books | [Amazon author store](https://www.amazon.com/stores/author/B08ZT331LY/allbooks?ccs_id=aed72b9f-71d9-41dc-adee-e9368a317acc) |
 | More apps | [drsamonline.github.io](https://drsamonline.github.io/) |
 | Email | [sohilmomin2000@gmail.com](mailto:sohilmomin2000@gmail.com) |
+
+## Tests
+
+`python3 -m pytest tests` prints the total, which is the number this section states:
+
+```
+111 passed
+```

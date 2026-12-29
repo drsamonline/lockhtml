@@ -77,6 +77,20 @@
       "licence": "own",
       "author": "Dr Sohil Momin",
       "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/assets/badge-licence.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn locally by badge-kit, no image service"
+    },
+    {
+      "path": "docs/assets/badge-pypi.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn locally by badge-kit, no image service"
     }
   ]
 }

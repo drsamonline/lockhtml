@@ -117,11 +117,17 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Install the suite's dependencies
-        run: npm install --no-audit --no-fund
+      # This repository is Python: the suite is pytest, so the job installs the package with its dev
+      # extra — the same line the test job above uses. Without it the gate ran pytest against nothing
+      # installed and reported "printed no N passed line".
+      - name: Install the package and the dev extra, which is what the suite imports
+        run: python3 -m pip install --quiet -e ".[dev]"
       - name: The five checks, pinned to gate-kit's canonical commit
         run: |
           git clone --quiet https://github.com/drsamonline/gate-kit /tmp/gate-kit

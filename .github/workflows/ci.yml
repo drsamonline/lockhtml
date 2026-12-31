@@ -128,6 +128,8 @@ jobs:
       # installed and reported "printed no N passed line".
       - name: Install the package and the dev extra, which is what the suite imports
         run: python3 -m pip install --quiet -e ".[dev]"
+      - name: Every file the page loads is in the worker's cache list
+        run: node tools/check-sw.mjs
       - name: The five checks, pinned to gate-kit's canonical commit
         run: |
           git clone --quiet https://github.com/drsamonline/gate-kit /tmp/gate-kit
